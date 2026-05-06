@@ -102,15 +102,15 @@ for easier medical consultations.
 
 ## Frontend
 
-* React Native / Flutter
-* Tailwind / NativeWind
+* React Native
+* Tailwind
 * TypeScript
 
 ## Backend
 
 * Node.js
 * Express.js / FastAPI
-* PostgreSQL
+* MongoDB
 
 ## AI & ML
 
@@ -121,8 +121,6 @@ for easier medical consultations.
 
 ## Integrations
 
-* Apple Health
-* Fitbit
 * Google Fit
 
 ---
